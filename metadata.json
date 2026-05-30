@@ -1,0 +1,6 @@
+{
+  "name": "SIP BPKH X JAYAPURA (sistem informasi pelayanan terpadu)",
+  "description": "SIPANDU BPKH X Jayapura - Sistem Informasi Pelayanan Terpadu Balai Pemantapan Kawasan Hutan Wilayah X Jayapura.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
